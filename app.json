@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "AI Invoice Pro",
+    "slug": "ai-invoice-pro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F7F4EF"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F4EF"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
